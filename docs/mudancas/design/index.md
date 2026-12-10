@@ -10,3 +10,4 @@
 | Cadastro | Vigente | [Cadastro](2026-10-11-cadastro-admin.md) |
 | Identidade | Vigente | [Identidade](2026-11-14-identidade-admin.md) |
 | Chaves | Vigente | [Chaves](2026-11-25-chaves.md) |
+| Caixa pela Pluggy | Vigente | [Caixa pela Pluggy](2026-12-10-caixa-pluggy-admin.md) |
