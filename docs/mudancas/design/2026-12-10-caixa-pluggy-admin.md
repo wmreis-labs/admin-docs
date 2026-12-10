@@ -53,7 +53,7 @@ Regras de classificação, casamento de duplicatas e a coleta ficam no serviço.
 - Selo da conexão da Pluggy: Conectada, Reconectar (erro de login ou consentimento expirado) ou Expira em N dias (a partir de 30 dias).
 - Reler agora relê a conexão e avisa que o Meu Pluggy atualiza os bancos uma vez por dia.
 - Drawer Registrar conexão: livro e identificador da conexão (`itemId`). Depois de gravado, o identificador aparece mascarado.
-- A conta Inter continua com o selo Coleta automática e o saldo da coleta do Inter.
+- A conta Inter da WMREIS aparece no livro WMREIS com o selo Coleta automática (Inter), o saldo e a hora da última coleta. Se a última coleta falhou, o selo vira Coleta com erro e mostra o motivo, sem dado pessoal. Essa conta só existe no admin; o Hostto não a mostra.
 
 ## Estados
 
