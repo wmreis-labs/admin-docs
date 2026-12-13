@@ -11,3 +11,4 @@
 | Identidade | Vigente | [Identidade](2026-11-14-identidade-admin.md) |
 | Chaves | Vigente | [Chaves](2026-11-25-chaves.md) |
 | Caixa pela Pluggy | Vigente | [Caixa pela Pluggy](2026-12-10-caixa-pluggy-admin.md) |
+| Conciliação das contas a vencer | Vigente | [Conciliação](2026-12-13-conciliacao-lembrete-admin.md) |
