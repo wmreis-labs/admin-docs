@@ -13,3 +13,4 @@
 | Caixa pela Pluggy | Vigente | [Caixa pela Pluggy](2026-12-10-caixa-pluggy-admin.md) |
 | Conciliação das contas a vencer | Vigente | [Conciliação](2026-12-13-conciliacao-lembrete-admin.md) |
 | Sistemas | Vigente | [Sistemas](2026-12-16-sistemas.md) |
+| Reserva no painel | Vigente | [Reserva](2026-12-18-reserva-admin.md) |
